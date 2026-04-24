@@ -1,0 +1,19 @@
+{
+  "name": "srm-fullstack-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SRM Full Stack Engineering Challenge - Hierarchical Data Processing API",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ..",
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
